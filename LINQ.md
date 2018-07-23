@@ -5,3 +5,7 @@
 // true, czyli tabela bez powtórzeń
 
 -- gridTable.DefaultView.RowFilter = "CompanyName < 'I'";
+
+-- DataView dv = dtWholeAmount.DefaultView;
+   dv.Sort = "IdArticle desc";
+   DataTable sortedDT = dv.ToTable();
